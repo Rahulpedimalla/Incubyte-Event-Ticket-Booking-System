@@ -1,0 +1,1 @@
+Add the complete, unedited ChatGPT conversation export(s) used for this assessment to this folder. Incubyte explicitly requires every AI session. This README is not a substitute for the original exported history. Redact credentials and personal information where the assessment permits.
